@@ -127,7 +127,7 @@ pexpect==4.9.0
 pillow==11.2.1
 platformdirs==4.3.8
 plotly==6.1.2
-prefect==3.4.7
+prefect==3.6.28.dev2
 prometheus_client==0.22.0
 prompt_toolkit==3.0.51
 protobuf==6.31.1
